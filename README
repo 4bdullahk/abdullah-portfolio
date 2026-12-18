@@ -1,0 +1,26 @@
+# Abdullah Tariq – Personal Portfolio
+
+A personal portfolio website showcasing my background, technical skills, projects, and professional experience.
+
+## About
+
+This portfolio was developed to present my work, skills, and achievements in a clean and responsive interface.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Docker
+- Nginx
+
+## Project Structure
+
+```text
+portfolio/
+│
+├── index.html
+├── AbdullahTariq-CV.pdf
+├── Images/
+├── Dockerfile
+└── README.md
